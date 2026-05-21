@@ -1,0 +1,17 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#F8FAFC"/>
+  <rect x="80" y="80" width="1040" height="640" rx="42" fill="white" stroke="#D4D4D8" stroke-width="3"/>
+  <rect x="128" y="132" width="944" height="68" rx="18" fill="#09090B"/>
+  <circle cx="172" cy="166" r="10" fill="#3B82F6"/>
+  <circle cx="206" cy="166" r="10" fill="#A3E635"/>
+  <circle cx="240" cy="166" r="10" fill="#F4F4F5"/>
+  <text x="128" y="275" fill="#09090B" font-family="Arial, sans-serif" font-size="58" font-weight="800">Creator Course System</text>
+  <text x="130" y="326" fill="#52525B" font-family="Arial, sans-serif" font-size="28">แพ็กความรู้ให้ขายได้แบบมืออาชีพ</text>
+  <rect x="132" y="388" width="410" height="236" rx="28" fill="#2563EB"/>
+  <polygon points="306,462 306,550 384,506" fill="white"/>
+  <rect x="594" y="390" width="420" height="30" rx="15" fill="#E4E4E7"/>
+  <rect x="594" y="448" width="360" height="30" rx="15" fill="#E4E4E7"/>
+  <rect x="594" y="506" width="300" height="30" rx="15" fill="#E4E4E7"/>
+  <rect x="594" y="584" width="210" height="52" rx="16" fill="#09090B"/>
+  <text x="626" y="619" fill="white" font-family="Arial, sans-serif" font-size="22" font-weight="700">Start lesson</text>
+</svg>

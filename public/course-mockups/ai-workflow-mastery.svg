@@ -1,0 +1,14 @@
+<svg width="1200" height="800" viewBox="0 0 1200 800" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="800" fill="#FAFAFA"/>
+  <rect x="88" y="92" width="1024" height="616" rx="38" fill="white" stroke="#D4D4D8" stroke-width="3"/>
+  <rect x="150" y="150" width="900" height="112" rx="30" fill="#A3E635"/>
+  <text x="190" y="220" fill="#09090B" font-family="Arial, sans-serif" font-size="54" font-weight="800">AI Workflow Mastery</text>
+  <rect x="150" y="332" width="250" height="230" rx="28" fill="#09090B"/>
+  <rect x="475" y="332" width="250" height="230" rx="28" fill="#2563EB"/>
+  <rect x="800" y="332" width="250" height="230" rx="28" fill="#F4F4F5"/>
+  <circle cx="275" cy="425" r="42" fill="#A3E635"/>
+  <path d="M250 480H300" stroke="white" stroke-width="18" stroke-linecap="round"/>
+  <path d="M575 410H625M575 455H655M575 500H610" stroke="white" stroke-width="18" stroke-linecap="round"/>
+  <path d="M878 410H972M878 455H1010M878 500H940" stroke="#09090B" stroke-width="18" stroke-linecap="round"/>
+  <text x="152" y="638" fill="#52525B" font-family="Arial, sans-serif" font-size="28">ระบบทำงานซ้ำด้วย AI ที่ใช้ได้จริง</text>
+</svg>
